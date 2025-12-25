@@ -1,0 +1,105 @@
+.header {
+  width: 100vw;
+  background: #fff;
+  box-shadow: 0 2px 12px 0 rgba(44, 62, 80, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem 1.2rem 0.7rem 1.2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  margin: 0;
+  min-height: 56px;
+}
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #6C63FF;
+  letter-spacing: -1px;
+  font-family: 'Inter', Arial, sans-serif;
+  margin: 0;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+}
+.menuWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  height: 100%;
+}
+.profileIcon {
+  font-size: 2rem;
+  color: #6C63FF;
+  cursor: pointer;
+  margin-left: 1.2rem;
+  transition: color 0.18s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.profileIcon:hover {
+  color: #FF6584;
+}
+.menu {
+  position: absolute;
+  top: 2.5rem;
+  right: 0;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.12);
+  border-radius: 1rem;
+  padding: 1rem 1.2rem;
+  min-width: 160px;
+  display: none;
+  flex-direction: column;
+  gap: 0.7rem;
+  z-index: 300;
+}
+.menuWrapper:hover .menu {
+  display: flex;
+}
+.subMenu {
+  margin-top: 0.5rem;
+  border-top: 1px solid #eee;
+  padding-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.simpleBar {
+  width: 100vw;
+  height: 10px;
+  background: linear-gradient(90deg, #6C63FF 60%, #FF6584 100%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 200;
+}
+@media (max-width: 900px) {
+  .header {
+    padding: 0.7rem 0.5rem 0.7rem 0.5rem;
+    min-height: 48px;
+  }
+  .logo {
+    font-size: 1.1rem;
+  }
+  .nav {
+    gap: 0.7rem;
+  }
+  .profileIcon {
+    font-size: 1.5rem;
+    margin-left: 0.5rem;
+  }
+  .menu {
+    min-width: 120px;
+    padding: 0.7rem 0.5rem;
+    top: 2rem;
+  }
+}

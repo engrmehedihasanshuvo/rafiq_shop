@@ -1,0 +1,141 @@
+:root {
+  --primary: #6C63FF;
+  --accent: #FF6584;
+  --background: #f6f7fb;
+  --card-bg: #fff;
+  --shadow: 0 8px 32px 0 rgba(44, 62, 80, 0.18), 0 1.5px 6px 0 rgba(44, 62, 80, 0.10);
+  --font-main: 'Inter', Arial, sans-serif;
+  --text-main: #2D3748;
+  --text-muted: #718096;
+  --glow: 0 0 8px 2px var(--primary);
+}
+
+.background {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f6f7fb 0%, #e9eafc 100%);
+  /* Subtle noise texture overlay */
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+.background::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('https://www.transparenttextures.com/patterns/symphony.png');
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.card {
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  border-radius: 1.5rem;
+  padding: 2.5rem 2rem 2rem 2rem;
+  min-width: 340px;
+  max-width: 90vw;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-family: var(--font-main);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.label {
+  font-size: 1rem;
+  color: var(--text-main);
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.input {
+  padding: 0.7rem 1rem;
+  border-radius: 0.7rem;
+  border: 1.5px solid #e2e8f0;
+  font-size: 1rem;
+  font-family: var(--font-main);
+  background: #f9f9fc;
+  color: var(--text-main);
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.input:focus {
+  border: 1.5px solid var(--primary);
+  box-shadow: 0 0 0 2px #e0e3ff;
+}
+
+.button {
+  margin-top: 0.5rem;
+  padding: 0.85rem 0;
+  border-radius: 0.8rem;
+  border: none;
+  background: linear-gradient(90deg, var(--primary) 60%, var(--accent) 100%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  font-family: var(--font-main);
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(108, 99, 255, 0.12);
+  transition: box-shadow 0.2s, filter 0.2s;
+  filter: brightness(1);
+}
+.button:hover, .button:focus {
+  box-shadow: var(--glow), 0 2px 8px 0 rgba(108, 99, 255, 0.18);
+  filter: brightness(1.08);
+}
+
+.links {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.98rem;
+}
+
+.link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.18s;
+}
+.link:hover, .link:focus {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.divider {
+  color: var(--text-muted);
+  font-size: 1.1em;
+  user-select: none;
+}
+
+@media (max-width: 480px) {
+  .card {
+    min-width: 90vw;
+    padding: 1.5rem 0.7rem 1.2rem 0.7rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+}

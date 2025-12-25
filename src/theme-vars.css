@@ -1,0 +1,38 @@
+:root {
+  --background-main: linear-gradient(120deg, #f8fafc 0%, #e9eafc 100%);
+  --background-header: rgba(255,255,255,0.95);
+  --background-sidebar: #fff;
+  --background-chat: #fff;
+  --background-input: #f7f8fa;
+  --background-selected: linear-gradient(90deg, #f0f3ff 0%, #f7f8fa 100%);
+  --background-bubble-ai: linear-gradient(135deg, #e6ffe6 0%, #d1f7c4 100%);
+  --background-bubble-user: #fff;
+  --background-date: #e2e2e2;
+  --primary: #6C63FF;
+  --primary-gradient: linear-gradient(90deg, #6C63FF 0%, #7C7BFF 100%);
+  --text-main: #232946;
+  --text-header: #232946;
+  --text-sidebar: #232946;
+  --text-date: #555;
+  --button-text: #fff;
+  --border-bubble-ai: #b2e7a7;
+}
+[data-theme="dark"] {
+  --background-main: linear-gradient(120deg, #232946 0%, #16161a 100%);
+  --background-header: #232946;
+  --background-sidebar: #16161a;
+  --background-chat: #232946;
+  --background-input: #232946;
+  --background-selected: linear-gradient(90deg, #232946 0%, #16161a 100%);
+  --background-bubble-ai: linear-gradient(135deg, #2e4d2f 0%, #1e2d1e 100%);
+  --background-bubble-user: #232946;
+  --background-date: #444;
+  --primary: #A9A1FF;
+  --primary-gradient: linear-gradient(90deg, #A9A1FF 0%, #7C7BFF 100%);
+  --text-main: #f4f4f4;
+  --text-header: #f4f4f4;
+  --text-sidebar: #f4f4f4;
+  --text-date: #ccc;
+  --button-text: #232946;
+  --border-bubble-ai: #6C63FF;
+}
